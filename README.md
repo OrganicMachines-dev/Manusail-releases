@@ -4,7 +4,7 @@ Manusail is a free desktop app for writing and revising books. Keep your manuscr
 
 Created by Marcin Hamiga under the name **Organic Machines**.
 
-**[Download the latest release](https://github.com/OrganicMachines-dev/Manusail-releases/releases/latest)** · [All releases](https://github.com/OrganicMachines-dev/Manusail-releases/releases)
+**[Download the latest release](https://github.com/OrganicMachines-dev/Manusail-releases/releases/latest)** · [Official website](https://manusail.organicmachines.dev/) · [All releases](https://github.com/OrganicMachines-dev/Manusail-releases/releases)
 
 ## Installation
 
