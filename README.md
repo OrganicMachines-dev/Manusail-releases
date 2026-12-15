@@ -8,7 +8,7 @@ Created by Marcin Hamiga under the name **Organic Machines**.
 
 ## Installation
 
-Choose the MSI installer for Windows x64 or the DMG disk image for Apple silicon Macs. Each release includes checksums, license terms and third-party source archives. GitHub’s automatic “Source code” downloads contain the repository documentation.
+Choose the MSI installer for Windows x64 or the DMG disk image for Apple silicon Macs. Each release links to checksums, license terms and the corresponding third-party sources. GitHub’s automatic “Source code” downloads contain the repository documentation.
 
 ## License and privacy
 

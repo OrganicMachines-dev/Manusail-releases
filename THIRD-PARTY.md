@@ -2,16 +2,18 @@
 
 Third-party components retain their own licenses and copyright notices. Their licenses take precedence over the Manusail agreement for the components they cover.
 
-## Source downloads
+## Source archive
 
-All four archives are available from the [1.0.0 release](https://github.com/OrganicMachines-dev/Manusail-releases/releases/tag/1.0.0). You can install Manusail without downloading them.
+[Download third-party licenses and corresponding sources for Manusail 1.0.0](https://github.com/OrganicMachines-dev/Manusail-releases/releases/download/1.0.0/Manusail-1.0.0-ThirdParty.zip). This optional ZIP contains the following files under `OSS/`.
 
-| Archive | Contents |
+| Path | Contents |
 | --- | --- |
-| [Third-party notices and sources](https://github.com/OrganicMachines-dev/Manusail-releases/releases/download/1.0.0/Manusail-1.0.0-OSS.zip) | License texts, attributions, JVM and EPUBCheck inventories, and sources for the components listed below |
-| [LanguageTool 6.8](https://github.com/OrganicMachines-dev/Manusail-releases/releases/download/1.0.0/LanguageTool-6.8.tar.gz) | Source code and build files for the language checker |
-| [OpenJDK 25.0.5+8](https://github.com/OrganicMachines-dev/Manusail-releases/releases/download/1.0.0/OpenJDK25U-jdk-sources_25.0.5_8.tar.gz) | Java runtime sources for macOS |
-| [OpenJDK 25.0.5.1+2](https://github.com/OrganicMachines-dev/Manusail-releases/releases/download/1.0.0/OpenJDK25U-jdk-sources_25.0.5.1_2.tar.gz) | Java runtime sources for Windows |
+| `licenses/`, `notices/`, `java-legal/`, `java-legal-windows/` | License texts and attributions |
+| `jvm-macos.txt`, `jvm-windows.txt`, `epubcheck.txt` | Library inventories |
+| `sources/LanguageTool-6.8.tar.gz` | Language checker source code and build files |
+| `sources/OpenJDK25U-jdk-sources_25.0.5_8.tar.gz` | Java runtime sources for macOS |
+| `sources/OpenJDK25U-jdk-sources_25.0.5.1_2.tar.gz` | Java runtime sources for Windows |
+| Other files in `sources/` | Additional library and dictionary sources |
 
 ## Language checking
 

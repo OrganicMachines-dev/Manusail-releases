@@ -51,7 +51,7 @@ In particular, you may modify the combined work for your own use, replace
 LGPL libraries with compatible versions, relink the program with those
 libraries and reverse engineer the combined work to debug such modifications.
 See THIRD-PARTY.md, the files distributed with the application and the
-license and source archives available with this release at
+third-party license and source archive available with this release at
 https://github.com/OrganicMachines-dev/Manusail-releases/releases/tag/1.0.0
 
 4. Privacy and network access
