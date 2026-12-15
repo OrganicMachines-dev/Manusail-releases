@@ -1,74 +1,84 @@
-Manusail 1.0.0 — umowa licencyjna użytkownika końcowego
-© 2026 Twórca Manusail. Wszelkie prawa zastrzeżone w zakresie własnych składników programu.
+Manusail 1.0.0 — End User License Agreement
+Copyright © 2026 Marcin Hamiga. All rights reserved in the proprietary
+components of Manusail.
 
-1. Bezpłatne korzystanie
+Marcin Hamiga, the creator and licensor of Manusail, is referred to in this
+agreement as "Organic Machines". Organic Machines is the name under which
+Marcin Hamiga publishes Manusail.
 
-Twórca Manusail (Licencjodawca) udziela użytkownikowi niewyłącznej, nieodpłatnej,
-bezterminowej licencji na korzystanie z Manusail 1.0.0 na całym świecie.
-Możesz instalować i uruchamiać program na dowolnej liczbie urządzeń, z których
-legalnie korzystasz, oraz tworzyć kopie zapasowe. Możesz używać programu
-prywatnie i zawodowo, także do tworzenia i sprzedaży książek. Zachowujesz
-swoje prawa do tekstów i projektów. Licencjodawca nie uzyskuje do nich praw.
+This English text is the authoritative version of the agreement. If a
+translation differs, the English text prevails to the extent permitted by law.
 
-Przed instalacją lub pierwszym uruchomieniem zapoznaj się z umową.
-Instalując program lub korzystając z niego, akceptujesz jej warunki.
-Jeśli ich nie akceptujesz, nie instaluj ani nie używaj programu na tej podstawie.
+1. Free use
 
-2. Dystrybucja i inżynieria wsteczna
+Organic Machines grants you a worldwide, perpetual, non-exclusive,
+royalty-free license to use Manusail 1.0.0. You may install and run it
+on any number of devices you are entitled to use and make backup copies.
+You may use Manusail for personal and professional purposes, including
+writing and selling books. You retain your rights to your writing and
+projects. Organic Machines acquires no rights to them under this agreement.
 
-Bez uprzedniej zgody Licencjodawcy nie wolno dalej rozpowszechniać instalatorów,
-plików binarnych ani kopii Manusail, także bezpłatnie, po zmianach lub jako
-części innego pakietu. Możesz swobodnie udostępniać odsyłacz do oficjalnej
-strony pobierania https://github.com/OrganicMachines-dev/Manusail-releases/releases
+Please read this agreement before installing or first running Manusail.
+By installing or using Manusail, you accept these terms. If you do not
+accept them, do not install or use Manusail under this agreement.
 
-Z zastrzeżeniem punktu 3 zabroniona jest inżynieria wsteczna własnych
-składników Manusail, w tym dekompilowanie, dezasemblowanie i odtwarzanie
-kodu źródłowego.
+2. Redistribution and reverse engineering
 
-3. Prawa ustawowe i składniki osób trzecich
+Subject to Section 3, you may not redistribute Manusail installers,
+binaries or other copies without prior permission from Organic Machines.
+This restriction includes free distribution, modified copies and copies
+bundled with other software. You may freely share the official download link
+https://github.com/OrganicMachines-dev/Manusail-releases/releases
 
-Ograniczenia umowy nie naruszają praw, których nie można wyłączyć umową.
-Dotyczy to m.in. sporządzenia niezbędnej kopii zapasowej, obserwowania,
-badania i testowania działania programu oraz dekompilacji koniecznej
-do zapewnienia interoperacyjności na warunkach przewidzianych prawem.
+Subject to Section 3, you may not reverse engineer the proprietary components
+of Manusail, including by decompiling, disassembling or reconstructing
+their source code.
 
-Biblioteki, środowisko Java, słowniki, fonty, modele i inne składniki osób
-trzecich podlegają własnym licencjom. W odniesieniu do tych składników
-ich licencje mają pierwszeństwo. Niniejsza umowa nie ogranicza przyznanych
-w nich praw do kopiowania, modyfikowania, wymiany, analizy ani dystrybucji.
+3. Statutory rights and third-party components
 
-W szczególności możesz modyfikować połączony program na własny użytek,
-wymieniać biblioteki LGPL na zgodne wersje, ponownie łączyć je z programem
-i prowadzić inżynierię wsteczną w celu debugowania takich modyfikacji.
-Informacje o składnikach, teksty licencji i źródła udostępniono w materiałach
-wydania 1.0.0 oraz w plikach dołączonych do programu.
+Nothing in this agreement restricts rights that applicable law makes
+non-waivable. Where the conditions set by law are met, these include
+making necessary backup copies, observing, studying or testing how the
+program works and decompiling it as necessary to achieve interoperability.
 
-4. Prywatność i sieć
+Third-party libraries, Java runtimes, dictionaries, fonts, models and other
+components remain subject to their own licenses. Those licenses take
+precedence for the components they cover. This agreement does not limit
+any rights they grant to copy, modify, replace, analyze or redistribute
+those components.
 
-Manusail nie zbiera telemetrii użytkowania. Pisanie i zapisywanie projektu
-odbywa się lokalnie. Program korzysta z internetu przy pobieraniu katalogów,
-modeli AI, komponentów potrzebnych do ich lokalnego uruchomienia i pakietów
-językowych. Wybór języka może automatycznie rozpocząć pobieranie brakującego
-pakietu. Serwery pobierania otrzymują dane techniczne połączenia, w tym
-adres IP i nazwę żądanego zasobu.
+In particular, you may modify the combined work for your own use, replace
+LGPL libraries with compatible versions, relink the program with those
+libraries and reverse engineer the combined work to debug such modifications.
+See THIRD-PARTY.md, the files distributed with the application and the
+license and source archives available with this release at
+https://github.com/OrganicMachines-dev/Manusail-releases/releases/tag/1.0.0
 
-Jeżeli skonfigurujesz zewnętrzny serwer AI, program komunikuje się ze
-wskazanym adresem. Przy użyciu AI treść zapytania i załączony kontekst,
-w tym fragmenty rękopisu, mogą trafić poza komputer. Przed użyciem zdalnego
-serwera sprawdź zasady przetwarzania danych przez jego operatora.
+4. Privacy and network access
 
-5. Brak gwarancji i granice odpowiedzialności
+Manusail does not collect usage telemetry. You write and save projects
+locally. Manusail uses the internet to download catalogs, AI models,
+components needed to run them locally and language packs. Selecting a
+language may automatically trigger a download of a missing pack. Download
+servers receive connection details such as your IP address and the name
+of the resource requested.
 
-Program jest udostępniany w stanie, w jakim się znajduje („as is”).
-Licencjodawca nie udziela gwarancji, w szczególności bezbłędnego lub
-nieprzerwanego działania, przydatności do określonego celu, poprawności
-wyników ani dostępności aktualizacji. Regularnie wykonuj niezależne kopie
-zapasowe i sprawdzaj wyniki przed publikacją.
+If you configure an external AI server, Manusail communicates with the
+address you specify. When you use AI features, your prompts and any
+included context, such as manuscript excerpts, may leave your computer.
+Review the server operator's data practices before using a remote server.
 
-W najszerszym zakresie dozwolonym przez prawo Licencjodawca wyłącza
-odpowiedzialność za wszelkie szkody wynikające z pobrania, instalacji,
-używania lub niemożności używania programu, w tym utratę danych, uszkodzenie
-plików, przestoje oraz utracone korzyści. Wyłączenie nie obejmuje szkód
-wyrządzonych umyślnie ani odpowiedzialności, której nie można prawnie
-wyłączyć lub ograniczyć. Umowa nie narusza bezwzględnie obowiązujących
-uprawnień użytkownika, w tym praw konsumenta.
+5. Disclaimer of warranties and limitation of liability
+
+Organic Machines provides Manusail "as is", without warranties of any kind,
+express or implied, to the fullest extent permitted by law. This includes
+any warranty of fitness for a particular purpose, uninterrupted or error-free
+operation, accuracy of results or availability of updates. Keep independent
+backups and check your work before publishing.
+
+To the fullest extent permitted by law, Organic Machines disclaims liability
+for any damage arising from downloading, installing, using or being unable
+to use Manusail, including loss of data, file corruption, downtime and lost
+profits. This exclusion does not apply to intentionally caused damage or
+to any liability that the law does not allow the parties to exclude or limit.
+Nothing in this agreement affects mandatory rights, including consumer rights.

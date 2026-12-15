@@ -1,17 +1,19 @@
 # Manusail
 
-Manusail to bezpłatna aplikacja na Windows i macOS do pisania i redagowania książek. W jednym projekcie możesz pracować nad rękopisem, porządkować wątki i sprawdzać, co działo się z bohaterami w kolejnych scenach.
+Manusail is a free desktop app for writing and revising books. Keep your manuscript, character profiles, settings and plot threads together in a local project. Track events on a timeline, plan revisions and export your book as an EPUB or a print-ready PDF.
 
-**[Pobierz najnowsze wydanie](https://github.com/OrganicMachines-dev/Manusail-releases/releases/latest)** · [Wszystkie wersje](https://github.com/OrganicMachines-dev/Manusail-releases/releases)
+Created by Marcin Hamiga under the name **Organic Machines**.
 
-## Pobieranie
+**[Download the latest release](https://github.com/OrganicMachines-dev/Manusail-releases/releases/latest)** · [All releases](https://github.com/OrganicMachines-dev/Manusail-releases/releases)
 
-W sekcji **Assets** wybierz instalator MSI dla Windows lub obraz DMG dla Maca z Apple Silicon. Archiwa „Source code” tworzone przez GitHub zawierają dokumentację tego repozytorium. Instalatory, umowę licencyjną, sumy SHA-256 i materiały dotyczące bibliotek znajdziesz przy danym wydaniu.
+## Installation
 
-## Licencja i prywatność
+Choose the MSI installer for Windows x64 or the DMG disk image for Apple silicon Macs. Each release includes checksums, license terms and third-party source archives. GitHub’s automatic “Source code” downloads contain the repository documentation.
 
-Manusail jest dostępny jako freeware, również do pracy zawodowej. Udostępniając program innym, podaj link do wydania. Dalsza dystrybucja binariów wymaga zgody twórcy z uwzględnieniem wyjątków opisanych w [umowie licencyjnej](LICENSE.txt).
+## License and privacy
 
-Projekty są zapisywane lokalnie. Manusail nie zbiera telemetrii użytkowania. Pobieranie pakietów językowych, modeli i środowiska AI wymaga dostępu do sieci. Jeśli wybierzesz zdalny serwer AI, może on otrzymać fragmenty rękopisu.
+Manusail is freeware. You can use it professionally and sell books you write with it. Please share the official download link. Redistributing Manusail binaries requires permission from Organic Machines, subject to the exceptions in the [End User License Agreement](LICENSE.txt).
 
-[Składniki zewnętrzne i ich licencje](THIRD-PARTY.md)
+Manusail saves projects locally and collects no usage telemetry. Downloading additional language packs, AI models and runtime components requires internet access. If you configure a remote AI server, it may receive prompts and manuscript excerpts.
+
+[Third-party licenses and source downloads](THIRD-PARTY.md)
